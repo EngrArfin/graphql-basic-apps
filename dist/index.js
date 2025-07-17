@@ -5,7 +5,6 @@ const typeDefs = `#graphql
     title: String
     author: String
   }
-
   type Query {
     books: [Book]
   }

@@ -1,10 +1,11 @@
 {
-  "name": "graphql-basic-app",
+  "name": "graphql-basic-apps",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "compile": "tsc",
+    "start": "node init && npm run compile && node ./dist/index.js"
   },
   "keywords": [],
   "author": "",
@@ -12,12 +13,9 @@
   "type": "module",
   "dependencies": {
     "@apollo/server": "^4.12.2",
-    "graphql": "^16.11.0"
-  },
-  "type": "module",
-  "scripts": {
-    "compile": "tsc",
-    "start": "npm run compile && node ./dist/index.js"
+    "dotenv": "^8.2.0",
+    "graphql": "^16.11.0",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/node": "^24.0.14",
